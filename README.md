@@ -1,4 +1,4 @@
-# Studyplan — Student Academic Task Management & Prioritization System
+# Studyplan - Student Academic Task Management & Prioritization System
 
 Capstone project. React + Tailwind CSS (frontend), Express + MySQL (backend).
 
